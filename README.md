@@ -24,3 +24,7 @@ workflow.json selects agents and dependencies. contracts/ contains per-step JSON
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## Web dashboard
+
+Run `python dashboard.py` and open http://127.0.0.1:8765. Load the example, choose Mock mode and click Run workflow. Approve the two gates in the chat panel. Click any agent to inspect its recorded execution timeline, input envelope, contracts and output. Live mode uses the existing Copilot CLI adapter and Terraform checks. The chat is a request/approval interface, not a general-purpose chatbot. Mock outputs are fixed fixtures. Runtime events are observable orchestration steps, not internal model reasoning or confirmed skill calls. Runs persist under `runs/<id>/dashboard.json`; the web UI only tracks runs in the current server process. Local single-user demo, not an authenticated production service. The original CLI remains available.
