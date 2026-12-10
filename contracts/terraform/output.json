@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "required": [
+    "status",
+    "files"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "completed",
+        "blocked",
+        "failed"
+      ]
+    },
+    "files": {
+      "type": "object",
+      "required": [
+        "main.tf",
+        "variables.tf"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "propertyNames": {
+        "pattern": "^[a-zA-Z0-9_-]+\\.tf$"
+      }
+    }
+  },
+  "additionalProperties": false
+}

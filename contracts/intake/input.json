@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "required": [
+    "run_id",
+    "step",
+    "inputs",
+    "output_contract"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "run_id": {
+      "type": "string"
+    },
+    "step": {
+      "const": "intake"
+    },
+    "inputs": {
+      "type": "object",
+      "required": [
+        "request"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "request": {
+          "type": "object"
+        }
+      }
+    },
+    "output_contract": {
+      "type": "object"
+    }
+  }
+}

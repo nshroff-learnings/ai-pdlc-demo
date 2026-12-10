@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "status",
+    "design"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "completed",
+        "blocked",
+        "failed"
+      ]
+    },
+    "design": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false
+}

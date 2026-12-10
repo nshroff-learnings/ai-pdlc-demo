@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "required": [
+    "run_id",
+    "step",
+    "inputs",
+    "output_contract"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "run_id": {
+      "type": "string"
+    },
+    "step": {
+      "const": "terraform"
+    },
+    "inputs": {
+      "type": "object",
+      "required": [
+        "request",
+        "intake",
+        "product-owner",
+        "technical-lead"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "request": {
+          "type": "object"
+        },
+        "intake": {
+          "type": "object"
+        },
+        "product-owner": {
+          "type": "object"
+        },
+        "technical-lead": {
+          "type": "object"
+        }
+      }
+    },
+    "output_contract": {
+      "type": "object"
+    }
+  }
+}

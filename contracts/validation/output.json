@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "status",
+    "findings",
+    "passed"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "completed",
+        "blocked",
+        "failed"
+      ]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "passed": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}

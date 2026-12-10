@@ -1,0 +1,3 @@
+{
+  "request": "Create an Azure Storage Account with blob private endpoint, private DNS, TLS 1.2, disabled shared keys and public access. Use existing VNet and subnet IDs. Generate code only."
+}

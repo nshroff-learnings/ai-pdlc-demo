@@ -1,0 +1,49 @@
+{
+  "steps": [
+    {
+      "agent": "intake",
+      "inputs": [
+        "request"
+      ],
+      "approval": false
+    },
+    {
+      "agent": "product-owner",
+      "inputs": [
+        "request",
+        "intake"
+      ],
+      "approval": true
+    },
+    {
+      "agent": "technical-lead",
+      "inputs": [
+        "request",
+        "intake",
+        "product-owner"
+      ],
+      "approval": true
+    },
+    {
+      "agent": "terraform",
+      "inputs": [
+        "request",
+        "intake",
+        "product-owner",
+        "technical-lead"
+      ],
+      "approval": false
+    },
+    {
+      "agent": "validation",
+      "inputs": [
+        "request",
+        "intake",
+        "product-owner",
+        "technical-lead",
+        "terraform"
+      ],
+      "approval": false
+    }
+  ]
+}
